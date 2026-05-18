@@ -1,0 +1,34 @@
+{
+  "success": false,
+  "episode_steps": 134,
+  "camera_parent_body": "link6",
+  "camera_pos": [
+    0.011784778,
+    0.070788172,
+    0.035150391
+  ],
+  "camera_rpy": [
+    0.028431427,
+    -1.195357377,
+    -1.617820568
+  ],
+  "camera_quat_wxyz": [
+    0.5763520148420513,
+    -0.3989988540817441,
+    -0.39690495179982266,
+    -0.5925240321419405
+  ],
+  "camera_convention": "world",
+  "data_keys": [
+    "images",
+    "joint_pos",
+    "joint_targets",
+    "joint_vel",
+    "orange_pos",
+    "orange_start",
+    "plate_goal",
+    "stage",
+    "success",
+    "tcp_pos"
+  ]
+}
